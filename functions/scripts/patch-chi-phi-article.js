@@ -133,7 +133,7 @@ async function main() {
 
   // 3.3 CTA đầu bài (sau <main>): Zalo + link bán hàng canonical
   const ctaTop = `
-<div class="article-top-cta" style="background:var(--surface-high);border:1px solid var(--outline-variant);border-left:4px solid var(--primary);border-radius:8px;padding:16px 20px;margin-bottom:28px">
+<div class="article-top-cta" style="background:var(--surface-high);border:1px solid var(--outline-variant);border-radius:8px;padding:16px 20px;margin-bottom:28px">
 <p style="margin:0 0 8px"><strong>Đặt mua giống keo lai AH1</strong> — giá ${GIÁ_AH1}, sỉ ${GIÁ_SỈ}.</p>
 <p style="margin:0">📲 <a href="https://zalo.me/${ZALO}">Nhắn Zalo: ${ZALO}</a> · Giao tại ${VÙNG_GIAO} · <a href="${SALES_URL}">Xem bảng giá chi tiết</a></p>
 </div>
