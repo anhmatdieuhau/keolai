@@ -1,0 +1,761 @@
+{
+  "generatedAt": "2026-08-12T08:38:39.341Z",
+  "totalArticles": 95,
+  "liveArticles": 76,
+  "groups": [
+    {
+      "cluster": "Tưới nước / vườn ươm",
+      "canonical": "he-thong-tuoi-nho-giot-vuon-uom",
+      "canonicalReason": "static slug (đang index)",
+      "members": [
+        {
+          "slug": "he-thong-tuoi-nho-giot-vuon-uom",
+          "title": "Hệ Thống Tưới Nhỏ Giọt Vườn Ươm — Tiết Kiệm 60-70% Nước",
+          "publishedDate": "2026-08-02",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "cach-uom-hom-keo-lai-tai-nha",
+          "title": "Cách Ươm Hom Keo Lai Tại Nhà — Từ Đọt Đến Cây Con 2 Tháng",
+          "publishedDate": "2026-08-08",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "chong-ung-ngap-vuon-uom-keo-lai-giai-doan-non",
+          "title": "Chống úng ngập cho vườn ươm keo lai giai đoạn non",
+          "publishedDate": "2026-05-18",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "he-thong-phun-suong-vuon-uom",
+          "title": "Hệ Thống Phun Sương Vườn Ươm — Đầu Tư Một Lần, Dùng Nhiều Năm",
+          "publishedDate": "2026-08-03",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "ki-thuat-tuoi-nuoc-keo-lai",
+          "title": "Kỹ Thuật Tưới Nước Cho Keo Lai Mới Trồng — Bao Nhiêu Là Đủ",
+          "publishedDate": "2026-04-02",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "quan-ly-nuoc-tuoi-keo-lai-mua-kho",
+          "title": "Quản lý nước tưới cho keo lai trong mùa khô",
+          "publishedDate": "2026-05-10",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "tan-dung-vuon-uom-keo-lai-thang-6",
+          "title": "Tận Dụng Vườn Ươm Keo Lai Hiệu Quả Tháng 6",
+          "publishedDate": "2026-06-09",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "toi-uu-hoa-thu-nhap-rung-keo-lai-3-5-nam-tuoi",
+          "title": "Tối ưu hóa thu nhập từ rừng keo lai 3-5 năm tuổi",
+          "publishedDate": "2026-05-22",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "tuoi-nuoc-cho-keo-lai-moi-trong",
+          "title": "Tưới Nước Cho Keo Lai Mới Trồng — Hướng Dẫn Giai Đoạn Đầu",
+          "publishedDate": "2026-03-23",
+          "source": "import",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "tuoi-nuoc-keo-lai-giam-hom",
+          "title": "Tưới Nước Hiệu Quả Cho Keo Lai Giâm Hom",
+          "publishedDate": "2026-06-08",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "xu-ly-co-dai-vuon-uom-keo-lai-non",
+          "title": "Xử lý cỏ dại hiệu quả cho vườn ươm keo lai non",
+          "publishedDate": "2026-05-19",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "Vùng miền",
+      "canonical": "trong-keo-lai-o-tay-nguyen",
+      "canonicalReason": "static slug (đang index)",
+      "members": [
+        {
+          "slug": "trong-keo-lai-o-tay-nguyen",
+          "title": "Trồng Keo Lai Ở Tây Nguyên — Đất Đỏ Bazan, Lợi Thế Và Thách Thức",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "cham-soc-cay-non-keo-lai-mua-mua-vung-cao-tay-nguyen",
+          "title": "Chăm sóc cây non keo lai mùa mưa vùng cao Tây Nguyên",
+          "publishedDate": "2026-05-03",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "chon-giong-keo-lai-phu-hop-vung-tay-nguyen",
+          "title": "Chọn giống keo lai phù hợp cho vùng Tây Nguyên",
+          "publishedDate": "2026-05-09",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "kinh-nghiem-ban-go-keo-duoc-gia",
+          "title": "Kinh Nghiệm Bán Gỗ Keo Được Giá — Bí Quyết Từ Nông Dân",
+          "publishedDate": "2026-04-08",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "kinh-nghiem-chon-giong-keo-lai-tot",
+          "title": "Kinh Nghiệm Chọn Giống Keo Lai Tốt Cho Vườn",
+          "publishedDate": "2026-06-05",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "kinh-nghiem-trong-keo-lai-dat-bazan-tay-nguyen",
+          "title": "Kinh nghiệm trồng keo lai trên đất bazan Tây Nguyên",
+          "publishedDate": "2026-05-21",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "kinh-nghiem-trong-keo-lai-dat-doc-tay-nguyen",
+          "title": "Kinh nghiệm trồng keo lai trên đất dốc Tây Nguyên",
+          "publishedDate": "2026-05-07",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "kinh-nghiem-trong-keo-lai-dong-nai",
+          "title": "Kinh Nghiệm Trồng Keo Lai Đồng Nai — Từ Trảng Bom Đến Long Khánh",
+          "publishedDate": "2026-04-07",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "kinh-nghiem-xu-ly-dat-truoc-khi-trong-keo-giam-hom",
+          "title": "Kinh Nghiệm Xử Lý Đất Trước Khi Trồng Keo Giâm Hom",
+          "publishedDate": "2026-06-04",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "mua-vu-tay-nguyen-thang-4-2026",
+          "title": "Mùa mưa Tây Nguyên — thời điểm vàng",
+          "publishedDate": "2026-04-01",
+          "source": "seasonal-campaign",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "trong-keo-lai-tay-nguyen",
+          "title": "Trồng Keo Lai Tây Nguyên — Đất Đỏ Bazan, Tiềm Năng Lớn",
+          "publishedDate": "2026-03-30",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "Mùa vụ / thời điểm",
+      "canonical": "ki-thuat-trong-keo-lai-mua-kho",
+      "canonicalReason": "đăng sớm nhất",
+      "members": [
+        {
+          "slug": "ki-thuat-trong-keo-lai-mua-kho",
+          "title": "Kỹ Thuật Trồng Keo Lai Mùa Khô — Tăng Tỷ Lệ Sống Lên 90%",
+          "publishedDate": "2026-04-09",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "cham-soc-cay-non-keo-lai-mua-mua-vung-cao-tay-nguyen",
+          "title": "Chăm sóc cây non keo lai mùa mưa vùng cao Tây Nguyên",
+          "publishedDate": "2026-05-03",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "cham-soc-vuon-keo-lai-non-mua-mua-thang-6",
+          "title": "Mùa Mưa Tháng 6: Chăm Sóc Vườn Keo Lai Non Hiệu Quả",
+          "publishedDate": "2026-06-15",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "ky-thuat-trong-keo-lai-thang-6",
+          "title": "Kỹ Thuật Trồng Keo Lai Giâm Hom Tháng 6",
+          "publishedDate": "2026-06-02",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "phong-ngua-sau-benh-hai-keo-lai-non-mua-mua",
+          "title": "Phòng ngừa sâu bệnh hại cây keo lai non mùa mưa",
+          "publishedDate": "2026-05-16",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "phong-tru-sau-benh-keo-lai-dau-mua-mua",
+          "title": "Phòng Trừ Sâu Bệnh Hại Keo Lai Đầu Mùa Mưa",
+          "publishedDate": "2026-06-01",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "quan-ly-nuoc-tuoi-keo-lai-mua-kho",
+          "title": "Quản lý nước tưới cho keo lai trong mùa khô",
+          "publishedDate": "2026-05-10",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "tan-dung-vuon-uom-keo-lai-thang-6",
+          "title": "Tận Dụng Vườn Ươm Keo Lai Hiệu Quả Tháng 6",
+          "publishedDate": "2026-06-09",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "thoi-diem-thu-hoach-keo-lai",
+          "title": "Thời Điểm Thu Hoạch Keo Lai — Bao Nhiêu Năm Thì Chặt Được?",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "Chống mối / sâu bệnh",
+      "canonical": "cach-chong-moi-cho-keo-lai",
+      "canonicalReason": "static slug (đang index)",
+      "members": [
+        {
+          "slug": "cach-chong-moi-cho-keo-lai",
+          "title": "Cách Chống Mối Cho Keo Lai — Bảo Vệ Cây Con Giai Đoạn Đầu",
+          "publishedDate": "2026-08-10",
+          "source": "auto-scheduler",
+          "weeklyViews": null,
+          "isStatic": true,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "benh-chet-heo-keo-lai",
+          "title": "Bệnh Chết Héo Keo Lai — Nguyên Nhân, Dấu Hiệu Và Cách Cứu",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "benh-ri-sat-tren-la-keo-lai",
+          "title": "Bệnh Rỉ Sắt Trên Lá Keo Lai — Cách Nhận Biết Và Điều Trị",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "phong-ngua-sau-benh-hai-keo-lai-non-mua-mua",
+          "title": "Phòng ngừa sâu bệnh hại cây keo lai non mùa mưa",
+          "publishedDate": "2026-05-16",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "phong-tru-sau-an-la-keo-lai-hieu-qua",
+          "title": "Phòng trừ sâu ăn lá keo lai hiệu quả",
+          "publishedDate": "2026-05-04",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "phong-tru-sau-benh-keo-lai",
+          "title": "Phòng Trừ Sâu Bệnh Keo Lai — Nhận Biết và Xử Lý Kịp Thời",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "phong-tru-sau-benh-keo-lai-dau-mua-mua",
+          "title": "Phòng Trừ Sâu Bệnh Hại Keo Lai Đầu Mùa Mưa",
+          "publishedDate": "2026-06-01",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "tuoi-nuoc-cho-keo-lai-moi-trong",
+          "title": "Tưới Nước Cho Keo Lai Mới Trồng — Hướng Dẫn Giai Đoạn Đầu",
+          "publishedDate": "2026-03-23",
+          "source": "import",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "Xen canh / nông lâm",
+      "canonical": "trong-xen-canh-voi-keo-lai",
+      "canonicalReason": "static slug (đang index)",
+      "members": [
+        {
+          "slug": "trong-xen-canh-voi-keo-lai",
+          "title": "Trồng Xen Canh Với Keo Lai — Sắn, Ngô, Đậu Trong 2 Năm Đầu",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "danh-gia-hieu-qua-kinh-te-trong-keo-lai-xen-canh",
+          "title": "Đánh giá hiệu quả kinh tế mô hình trồng keo lai xen canh",
+          "publishedDate": "2026-05-11",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "mo-hinh-nong-lam-ket-hop-keo-lai",
+          "title": "Mô Hình Nông Lâm Kết Hợp Với Keo Lai — Tăng Thu Nhập Gấp Đôi",
+          "publishedDate": "2026-04-05",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "nuoi-ong-duoi-tan-keo-lai",
+          "title": "Nuôi Ong Dưới Tán Keo Lai — Thu Nhập Thêm 50-70 Triệu/Năm",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "trong-keo-lai-ket-hop-chan-nuoi",
+          "title": "Trồng Keo Lai Kết Hợp Chăn Nuôi — Mô Hình Nông Lâm Tổng Hợp",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "trong-keo-lai-xen-canh",
+          "title": "Trồng Keo Lai Xen Canh — Mô Hình Nông Lâm Kết Hợp",
+          "publishedDate": "2026-03-24",
+          "source": "import",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "Chọn đất / xử lý đất",
+      "canonical": "cach-chon-dat-trong-keo-lai",
+      "canonicalReason": "static slug (đang index)",
+      "members": [
+        {
+          "slug": "cach-chon-dat-trong-keo-lai",
+          "title": "Cách Chọn Đất Trồng Keo Lai — Loại Đất Nào Cho Năng Suất Cao Nhất",
+          "publishedDate": "2026-08-11",
+          "source": "auto-scheduler",
+          "weeklyViews": null,
+          "isStatic": true,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "cach-lam-dat-bac-thang-trong-keo",
+          "title": "Cách Làm Đất Bậc Thang Trồng Keo — Kỹ Thuật Chống Xói Mòn",
+          "publishedDate": "2026-08-09",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "cach-xu-ly-dat-truoc-khi-trong-keo",
+          "title": "Cách Xử Lý Đất Trước Khi Trồng Keo — Phát Dọn, Đào Hố, Bón Lót",
+          "publishedDate": "2026-08-07",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "kinh-nghiem-xu-ly-dat-truoc-khi-trong-keo-giam-hom",
+          "title": "Kinh Nghiệm Xử Lý Đất Trước Khi Trồng Keo Giâm Hom",
+          "publishedDate": "2026-06-04",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "trong-keo-lai-tren-dat-doi-troc",
+          "title": "Trồng Keo Lai Trên Đất Đồi Trọc — Kỹ Thuật Phủ Xanh Đất Bạc Màu",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "AH7 / so sánh giống",
+      "canonical": "keo-lai-ah7-dac-tinh-va-so-sanh",
+      "canonicalReason": "static slug (đang index)",
+      "members": [
+        {
+          "slug": "keo-lai-ah7-dac-tinh-va-so-sanh",
+          "title": "Keo Lai AH7 — Đặc Tính Và So Sánh Với AH1",
+          "publishedDate": "2026-07-31",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "giong-keo-lai-ah1-dac-tinh",
+          "title": "Giống Keo Lai AH1 — Đặc Tính, Ưu Điểm Và Vùng Trồng Phù Hợp",
+          "publishedDate": "2026-08-05",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "ky-thuat-trong-keo-lai-ah1",
+          "title": "Quy Trình Giâm Đọt Keo Lai AH1 — Từ Cắt Đọt Đến Xuất Vườn",
+          "publishedDate": "2026-03-15",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "so-sanh-keo-lai-ah1-ah7",
+          "title": "So Sánh Giống Keo Lai AH1 và AH7: Nên Chọn Loại Nào?",
+          "publishedDate": "2026-06-22",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "Giá giống / mua giống",
+      "canonical": "bang-gia-cay-giong-keo-lai-2025",
+      "canonicalReason": "static slug (đang index)",
+      "members": [
+        {
+          "slug": "bang-gia-cay-giong-keo-lai-2025",
+          "title": "Bảng Giá Cây Giống Keo Lai AH1 Toàn Quốc — Cập Nhật 2025",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "bang-gia-giong-keo-lai-2025",
+          "title": "Bảng Giá Giống Keo Lai 2025 — Cấy Mô vs Giâm Hom",
+          "publishedDate": "2026-03-31",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "mua-giong-keo-lai",
+          "title": "Mua Giống Keo Lai: Hướng Dẫn Chi Tiết, Bảng Giá Mới Nhất & Địa Chỉ Uy ",
+          "publishedDate": "2026-04-03",
+          "source": "pipeline_writer",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "Tỉa cành",
+      "canonical": "ky-thuat-tia-canh-tia-thua",
+      "canonicalReason": "static slug (đang index)",
+      "members": [
+        {
+          "slug": "ky-thuat-tia-canh-tia-thua",
+          "title": "Kỹ Thuật Tỉa Cành Tỉa Thưa Keo Lai — Tăng Giá Trị Gỗ Xẻ",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "ky-thuat-tia-canh-keo-lai",
+          "title": "Kỹ Thuật Tỉa Cành Keo Lai — Nâng Cao Chất Lượng Gỗ",
+          "publishedDate": "2026-03-22",
+          "source": "import",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        },
+        {
+          "slug": "ky-thuat-tia-canh-tao-tan-keo-lai-kien-thiet",
+          "title": "Kỹ Thuật Tỉa Cành Tạo Tán Cho Keo Lai Giai Đoạn Kiến Thiết",
+          "publishedDate": "2026-06-19",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "Giá gỗ",
+      "canonical": "gia-go-keo-lai-2025",
+      "canonicalReason": "đăng sớm nhất",
+      "members": [
+        {
+          "slug": "gia-go-keo-lai-2025",
+          "title": "Giá Gỗ Keo Lai 2025 — Gỗ Nguyên Liệu, Gỗ Xẻ Và Gỗ FSC",
+          "publishedDate": "2026-08-05",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "kinh-nghiem-ban-go-keo-duoc-gia",
+          "title": "Kinh Nghiệm Bán Gỗ Keo Được Giá — Bí Quyết Từ Nông Dân",
+          "publishedDate": "2026-04-08",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "Bón phân",
+      "canonical": "bon-phan-cho-keo-lai",
+      "canonicalReason": "static slug (đang index)",
+      "members": [
+        {
+          "slug": "bon-phan-cho-keo-lai",
+          "title": "Bón Phân Cho Keo Lai — Công Thức và Lịch Bón Từng Giai Đoạn",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "su-dung-phan-huu-co-keo-lai-kien-thiet",
+          "title": "Sử dụng phân hữu cơ cho keo lai giai đoạn kiến thiết",
+          "publishedDate": "2026-05-08",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "FSC / chứng chỉ",
+      "canonical": "rung-trong-keo-lai-va-chung-chi-fsc",
+      "canonicalReason": "static slug (đang index)",
+      "members": [
+        {
+          "slug": "rung-trong-keo-lai-va-chung-chi-fsc",
+          "title": "Rừng Trồng Keo Lai Và Chứng Chỉ FSC — Lợi Ích Và Quy Trình",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "chung-chi-fsc-cho-rung-keo-lai",
+          "title": "Chứng Chỉ FSC Cho Rừng Keo Lai — Tăng Giá Trị Gỗ Xuất Khẩu",
+          "publishedDate": "2026-04-03",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "Vay vốn / chính sách",
+      "canonical": "vay-von-trong-rung-keo-lai",
+      "canonicalReason": "static slug (đang index)",
+      "members": [
+        {
+          "slug": "vay-von-trong-rung-keo-lai",
+          "title": "Vay Vốn Trồng Rừng Keo Lai — Chính Sách Hỗ Trợ Từ Nhà Nước",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "ho-tro-cay-non-keo-lai-vuot-giai-doan-ret-dam",
+          "title": "Hỗ trợ cây non keo lai vượt qua giai đoạn rét đậm",
+          "publishedDate": "2026-05-12",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": false,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "Thu hoạch / gỗ ứng dụng",
+      "canonical": "thoi-diem-thu-hoach-keo-lai",
+      "canonicalReason": "static slug (đang index)",
+      "members": [
+        {
+          "slug": "thoi-diem-thu-hoach-keo-lai",
+          "title": "Thời Điểm Thu Hoạch Keo Lai — Bao Nhiêu Năm Thì Chặt Được?",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "go-keo-lai-dung-lam-gi",
+          "title": "Gỗ Keo Lai Dùng Làm Gì — Từ Gỗ Dăm Đến Nội Thất Xuất Khẩu",
+          "publishedDate": "2026-08-04",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    },
+    {
+      "cluster": "Phòng cháy / bão",
+      "canonical": "phong-chay-chua-chay-rung-keo",
+      "canonicalReason": "static slug (đang index)",
+      "members": [
+        {
+          "slug": "phong-chay-chua-chay-rung-keo",
+          "title": "Phòng Cháy Chữa Cháy Rừng Keo Lai — Kế Hoạch Và Biện Pháp",
+          "publishedDate": "2026-03-29",
+          "source": "mdx-import",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "CANONICAL"
+        },
+        {
+          "slug": "keo-lai-chong-gio-bao",
+          "title": "Keo Lai Chống Gió Bão — Kỹ Thuật Giảm Thiệt Hại",
+          "publishedDate": "2026-07-30",
+          "source": "auto-scheduler",
+          "weeklyViews": 0,
+          "isStatic": true,
+          "suggested": "redirect → canonical"
+        }
+      ]
+    }
+  ],
+  "unassignedCount": 13
+}

@@ -1,6 +1,7 @@
 {
   "firestore": {
-    "rules": "firestore.rules"
+    "rules": "firestore.rules",
+    "indexes": "firestore.indexes.json"
   },
   "functions": {
     "source": "functions"
@@ -37,24 +38,38 @@
         ]
       },
       {
-        "source": "**/*.@(css|js)",
+        "source": "**/_next/static/**",
         "headers": [
           {
             "key": "Cache-Control",
-            "value": "max-age=86400"
+            "value": "max-age=31536000, immutable"
+          }
+        ]
+      },
+      {
+        "source": "**/*.@(woff|woff2|ttf|otf)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "max-age=31536000, immutable"
           }
         ]
       }
     ],
     "redirects": [
       {
-        "source": "/articles/gia-go-keo-lai-2025/",
-        "destination": "/articles/chi-phi-trong-1-ha-keo-lai/",
+        "source": "/articles/cach-xu-ly-dat-truoc-khi-trong-keo/",
+        "destination": "/articles/kinh-nghiem-xu-ly-dat-truoc-khi-trong-keo-giam-hom/",
         "type": 301
       },
       {
-        "source": "/articles/cach-xu-ly-dat-truoc-khi-trong-keo/",
-        "destination": "/articles/kinh-nghiem-xu-ly-dat-truoc-khi-trong-keo-giam-hom/",
+        "source": "/articles/mua-giong-keo-lai/",
+        "destination": "/articles/bang-gia-cay-giong-keo-lai-2025/",
+        "type": 301
+      },
+      {
+        "source": "/articles/bang-gia-giong-keo-lai-2025/",
+        "destination": "/articles/bang-gia-cay-giong-keo-lai-2025/",
         "type": 301
       }
     ],
