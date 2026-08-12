@@ -167,10 +167,11 @@ async function main() {
 
   await db.collection(BACKUP_COLLECTION).doc(SLUG).set({
     html: oldHtml,
+    title: oldTitle,
     backedUpAt: admin.firestore.FieldValue.serverTimestamp(),
   });
-  await db.collection('articles').doc(SLUG).update({ html });
-  console.log('\n✅ Đã ghi + backup html cũ → article_backups_v3/chi-phi-trong-1-ha-keo-lai');
+  await db.collection('articles').doc(SLUG).update({ html, title: NEW_TITLE });
+  console.log('\n✅ Đã ghi (html + title) + backup html cũ → article_backups_v3/chi-phi-trong-1-ha-keo-lai');
 }
 
 main().catch((e) => { console.error('❌', e); process.exit(1); });
