@@ -1,0 +1,183 @@
+<title>Báo cáo SEO 12/08/2026 — keolaigiamhom.vn</title>
+<style>
+  :root {
+    --bg: #f9f9f8; --surface: #ffffff; --surface-low: #f3f4f3; --border: #e3e6e2;
+    --text: #1a2420; --muted: #5b6660; --primary: #0f5238; --primary-soft: #e2efe7;
+    --accent: #b98a2e; --accent-soft: #f6edda;
+    --ok: #1e7d4f; --ok-soft: #e3f3ea; --warn: #a35c1f; --warn-soft: #f9ecdc;
+    --bad: #b03a2e; --bad-soft: #fae7e4;
+    --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #121815; --surface: #1a211d; --surface-low: #222b26; --border: #334038;
+      --text: #e4ebe6; --muted: #9aa8a0; --primary: #7fbf9c; --primary-soft: #1c3126;
+      --accent: #d4ab5f; --accent-soft: #33290f;
+      --ok: #6fcf97; --ok-soft: #16301f; --warn: #e0a869; --warn-soft: #33261a;
+      --bad: #e58a7d; --bad-soft: #3a1f1c;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #121815; --surface: #1a211d; --surface-low: #222b26; --border: #334038;
+    --text: #e4ebe6; --muted: #9aa8a0; --primary: #7fbf9c; --primary-soft: #1c3126;
+    --accent: #d4ab5f; --accent-soft: #33290f;
+    --ok: #6fcf97; --ok-soft: #16301f; --warn: #e0a869; --warn-soft: #33261a;
+    --bad: #e58a7d; --bad-soft: #3a1f1c;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; background: var(--bg); color: var(--text); line-height: 1.65; padding: 40px 20px 80px; }
+  .wrap { max-width: 880px; margin: 0 auto; }
+  header { border-bottom: 1px solid var(--border); padding-bottom: 24px; margin-bottom: 32px; }
+  .site { font-size: 12px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  h1 { font-size: 28px; line-height: 1.3; margin: 8px 0 12px; color: var(--text); }
+  .lead { color: var(--muted); font-size: 15px; max-width: 640px; }
+  h2 { font-size: 20px; margin: 44px 0 14px; color: var(--primary); }
+  h3 { font-size: 15px; margin: 24px 0 8px; }
+  p { margin-bottom: 12px; font-size: 14.5px; }
+  .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 20px 0; }
+  .card { background: var(--surface); border: 1px solid var(--border); border-radius: 10px; padding: 16px; }
+  .card .num { font-size: 26px; font-weight: 800; color: var(--primary); line-height: 1.2; }
+  .card .lbl { font-size: 12.5px; color: var(--muted); margin-top: 4px; }
+  table { width: 100%; border-collapse: collapse; background: var(--surface); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; font-size: 13.5px; }
+  th, td { padding: 9px 12px; text-align: left; border-bottom: 1px solid var(--border); vertical-align: top; }
+  th { background: var(--surface-low); font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+  tr:last-child td { border-bottom: none; }
+  .tblwrap { overflow-x: auto; border-radius: 10px; }
+  code { font-family: var(--mono); font-size: 12.5px; background: var(--surface-low); padding: 1px 6px; border-radius: 5px; }
+  .chip { display: inline-block; padding: 1px 9px; border-radius: 999px; font-size: 11.5px; font-weight: 700; }
+  .ok { background: var(--ok-soft); color: var(--ok); }
+  .warn { background: var(--warn-soft); color: var(--warn); }
+  .bad { background: var(--bad-soft); color: var(--bad); }
+  .neutral { background: var(--surface-low); color: var(--muted); }
+  .callout { background: var(--accent-soft); border: 1px solid var(--border); border-radius: 10px; padding: 14px 18px; margin: 18px 0; font-size: 14px; }
+  .callout b { color: var(--accent); }
+  .mono { font-family: var(--mono); font-size: 13px; }
+  ul { margin: 8px 0 14px 22px; font-size: 14.5px; }
+  li { margin-bottom: 6px; }
+  .foot { margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: 12.5px; }
+</style>
+
+<header>
+  <div class="wrap">
+    <div class="site">Báo cáo triển khai — SEO kỹ thuật</div>
+    <h1>Báo cáo SEO 12/08/2026 — keolaigiamhom.vn</h1>
+    <p class="lead">Gộp bài trùng, khôi phục 14 canonical bị ghi đè, vá conversion bài chi phí, dọn hàng đợi tự động. Không tạo bài mới, không deploy ngoài lệ, mọi thay đổi có rollback.</p>
+  </div>
+</header>
+
+<div class="wrap">
+
+  <div class="cards">
+    <div class="card"><div class="num">15/15</div><div class="lbl">Verify PASS trên production</div></div>
+    <div class="card"><div class="num">78 → 74</div><div class="lbl">URL trong sitemap (giảm)</div></div>
+    <div class="card"><div class="num">14</div><div class="lbl">Bài static bị ghi đè — đã khôi phục</div></div>
+    <div class="card"><div class="num">3</div><div class="lbl">Scheduler sinh bài — đã pause</div></div>
+    <div class="card"><div class="num">8</div><div class="lbl">Topic pending trùng — đã khóa</div></div>
+    <div class="card"><div class="num">4</div><div class="lbl">Redirect 301 đang live</div></div>
+  </div>
+
+  <h2>1. Bối cảnh</h2>
+  <p>Site đang ở <b>84 clicks / 2.461 imp (CTR 3,41%, vị trí 5,5)</b>, nhưng money query <b>"1 ha keo được bao nhiêu tiền" đứng 2 clicks trong 5 tuần</b> dù impressions tăng 57 → 125. Trong 2 ngày 11–12/08, hệ thống tự động sinh thêm bài trùng với bài đang index — ưu tiên P0.</p>
+
+  <h2>2. Phát hiện then chốt (root cause)</h2>
+  <div class="callout">
+    <b>Auto-scheduler không tạo URL mới — nó GHI ĐÈ bài static đang index.</b> Cloud Function <code>scheduleContentGeneration</code> dùng <code>doc(topic.slug).set()</code> <b>không merge</b>, mà slug trong bảng <code>topics</code> (seeded 29/03) trùng 16 static slug. Kết quả: <b>14 bài static bị thay nội dung bằng nội dung AI</b> trên chính URL đang rank (28/07 → 11/08 VN) — gồm cả bài chi phí (money query) và bài AH7 (đang #6). Hai "bài trùng" báo cáo ngày 11–12/08 chính là <code>cach-chong-moi-cho-keo-lai</code> và <code>cach-chon-dat-trong-keo-lai</code> bị đè trên cùng URL → <b>không thể 301, chỉ có thể khôi phục nội dung</b>.
+  </div>
+  <p>Chuỗi sự kiện: <code>autoReplenishTopics</code> nạp topic → <code>scheduleContentGeneration</code> (M/W/F) pick topic pending → DeepSeek viết → <code>set()</code> ghi đè → Firestore trigger <code>pingGoogleAfterPublish</code> báo Google "có bài mới" trên URL cũ.</p>
+
+  <h2>3. Việc 1 — Cứu cụm trang bán hàng khỏi Not-indexed</h2>
+  <div class="tblwrap"><table>
+    <tr><th>Trang</th><th>Trạng thái</th><th>Xử lý</th></tr>
+    <tr><td class="mono">bang-gia-cay-giong-keo-lai-2025</td><td><span class="chip ok">Indexed · đang rank (130 imp)</span></td><td><b>CANONICAL</b> — giữ nguyên</td></tr>
+    <tr><td class="mono">mua-giong-keo-lai</td><td><span class="chip bad">Not indexed</span></td><td><span class="chip ok">301</span> → canonical (CDN + Firestore)</td></tr>
+    <tr><td class="mono">bang-gia-giong-keo-lai-2025</td><td><span class="chip bad">Not indexed</span></td><td><span class="chip ok">301</span> → canonical (CDN + Firestore)</td></tr>
+  </table></div>
+  <p>Canonical được củng cố nhắm "giống keo lai ah1" (#14) và "giá giống cây keo lai".</p>
+
+  <h2>4. Việc 2 — Gộp bài trùng & khôi phục canonical</h2>
+  <h3>4.1 Khôi phục 14 bài static bị ghi đè</h3>
+  <p>Nội dung MDX tĩnh còn nguyên ở git HEAD (35 file) → tái tạo HTML bằng đúng hàm <code>buildArticlePage</code> production (extract từ <code>functions/index.js</code>, không copy-paste). <b>Bản AI bị thay được backup sang collection <code>article_backups/</code> trước khi ghi</b> — rollback 1 lệnh.</p>
+  <div class="tblwrap"><table>
+    <tr><th>#</th><th>Slug (canonical)</th><th>Ngày bị đè (VN)</th><th>Nội dung</th></tr>
+    <tr><td>1</td><td class="mono">chi-phi-trong-1-ha-keo-lai</td><td>07/08</td><td>Bài money query — quan trọng nhất</td></tr>
+    <tr><td>2</td><td class="mono">keo-lai-ah7-dac-tinh-va-so-sanh</td><td>31/07</td><td>Đang rank #6 — KHÔNG viết bài AH7 mới (giữ)</td></tr>
+    <tr><td>3</td><td class="mono">cach-chong-moi-cho-keo-lai</td><td>10/08</td><td>"Bài trùng" 11/08 — thật ra bị đè cùng URL</td></tr>
+    <tr><td>4</td><td class="mono">cach-chon-dat-trong-keo-lai</td><td>11/08</td><td>"Bài trùng" 12/08 — thật ra bị đè cùng URL</td></tr>
+    <tr><td>5–14</td><td class="mono">cach-lam-dat-bac-thang · cach-uom-hom · giong-keo-lai-ah1 · go-keo-lai-dung-lam-gi · he-thong-phun-suong · he-thong-tuoi-nho-giot · hieu-qua-kinh-te · keo-lai-chong-gio-bao · keo-lai-va-bien-doi-khi-hau · ki-thuat-lam-co</td><td>28/07–09/08</td><td>Khôi phục toàn bộ</td></tr>
+  </table></div>
+
+  <h3>4.2 Redirect URL-trùng-thật</h3>
+  <div class="tblwrap"><table>
+    <tr><th>Từ (redirect)</th><th>Đến (canonical)</th><th>Lý do</th></tr>
+    <tr><td class="mono">so-sanh-keo-lai-ah1-ah7</td><td class="mono">keo-lai-ah7-dac-tinh-va-so-sanh</td><td>Bài 06/22 (auto) cùng chủ đề với static đang rank</td></tr>
+    <tr><td class="mono">cach-xu-ly-dat-truoc-khi-trong-keo</td><td class="mono">kinh-nghiem-xu-ly-dat-truoc-khi-trong-keo-giam-hom</td><td>Bắt bug: CDN đã 301 (phase 1) nhưng doc chưa có redirectTo → sitemap vẫn liệt kê URL đã redirect</td></tr>
+  </table></div>
+
+  <h3>4.3 Dọn hàng đợi — chặn đẻ tiếp</h3>
+  <p>8 topic pending trùng static slug/chủ đề → <code>status = blocked</code> (không xóa, khôi phục được):</p>
+  <ul>
+    <li>Trùng slug static: <code>bang-gia-cay-giong-keo-lai-2025</code> (sẽ đè trang bán hàng!), <code>benh-chet-heo-keo-lai</code>, <code>benh-ri-sat-tren-la-keo-lai</code>, <code>bon-phan-cho-keo-lai</code>, <code>phong-tru-sau-benh-keo-lai</code></li>
+    <li>Trùng chủ đề: <code>chi-phi-trong-1-hecta-keo-lai</code>, <code>thu-hoach-keo-lai-dung-thoi-diem</code>, <code>trong-rung-keo-lai-dat-chung-chi-fsc</code></li>
+  </ul>
+
+  <h2>5. Việc 3 — Vá conversion bài chi phí (money query)</h2>
+  <p>Patch <b>metadata + CTA + FAQ</b> trên bài đang có — không viết lại nội dung:</p>
+  <div class="tblwrap"><table>
+    <tr><th>Thành phần</th><th>Trước</th><th>Sau</th></tr>
+    <tr><td>Title</td><td class="mono">…Từ A-Z — Bảng Tính Chi Tiết 2025</td><td class="mono"><b>Chi Phí Trồng 1 Ha Keo Lai 2026 — Đầu Tư &amp; Lợi Nhuận (Kèm Bảng Giá Giống)</b></td></tr>
+    <tr><td>Meta description</td><td>Mô tả chung chung</td><td>Trả lời thẳng "1 ha hết bao nhiêu tiền", kèm giá thật + CTA</td></tr>
+    <tr><td>CTA</td><td>Chỉ số điện thoại cũ</td><td>Zalo 0907 282 960 + link trang bảng giá (đầu bài & cuối bài)</td></tr>
+    <tr><td>FAQ + Schema</td><td>Không có</td><td>5 câu hỏi tiền bạc (HTML + FAQPage JSON-LD): 1ha được bao nhiêu tiền, chi phí ban đầu, giá giống AH1, mua ở đâu/giao vùng nào, bao lâu thu hoạch</td></tr>
+  </table></div>
+  <p>Giá đưa vào từ <b>input thật của chủ vườn</b> (không bịa số): giống <b>600đ/cây</b> · sỉ <b>550đ/cây từ 1 vạn (10.000) cây</b> · Zalo <b>0907 282 960</b> · giao <b>cả nước</b>. Đã xác minh trong Firestore: FAQPage ×1, 600đ ×10, 550đ ×8, zalo.me ×2. Backup html cũ → <code>article_backups_v3/</code>.</p>
+  <p class="mono">⏳ Trang live hiện bản mới sau khi CDN cache hết hạn (s-maxage 86400 → ≤24h, ~sáng 13/08).</p>
+
+  <h2>6. Verify trên production — 15/15 PASS</h2>
+  <div class="tblwrap"><table>
+    <tr><th>Nhóm kiểm tra</th><th>Kết quả</th></tr>
+    <tr><td>4 redirect 301 (CDN + doc)</td><td><span class="chip ok">4/4 PASS</span></td></tr>
+    <tr><td>5 canonical trả về 200</td><td><span class="chip ok">5/5 PASS</span></td></tr>
+    <tr><td>Sitemap không chứa URL đã redirect</td><td><span class="chip ok">4/4 PASS</span></td></tr>
+    <tr><td>Sitemap không có URL trùng</td><td><span class="chip ok">PASS</span></td></tr>
+    <tr><td>Số URL sitemap</td><td><span class="chip ok">78 → 74 (giảm đúng ràng buộc)</span></td></tr>
+  </table></div>
+  <p>Script: <code>functions/scripts/verify-merges.sh</code> (curl 301/200, sitemap, đếm URL) — chạy trước & sau deploy.</p>
+
+  <h2>7. Việc 4 — Nhóm nghi trùng (đề xuất, chưa tự gộp)</h2>
+  <p>15 nhóm phát hiện từ quét toàn bộ Firestore — canonical đề xuất ưu tiên: static đang index &gt; bài có traffic &gt; bài cũ. Chi tiết đầy đủ: <code>audit-duplicates-report.json</code> (kèm PR).</p>
+  <div class="tblwrap"><table>
+    <tr><th>Nhóm</th><th>Số bài</th><th>Canonical đề xuất</th></tr>
+    <tr><td>Tưới nước / vườn ươm</td><td>—</td><td class="mono">he-thong-tuoi-nho-giot-vuon-uom · he-thong-phun-suong-vuon-uom · cach-uom-hom-keo-lai-tai-nha</td></tr>
+    <tr><td>Vùng miền</td><td>—</td><td class="mono">trong-keo-lai-o-tay-nguyen · kinh-nghiem-trong-keo-lai-dong-nai</td></tr>
+    <tr><td>Mùa vụ / thời điểm</td><td>9</td><td class="mono">ki-thuat-trong-keo-lai-mua-kho</td></tr>
+    <tr><td>Chống mối / sâu bệnh</td><td>8</td><td class="mono">cach-chong-moi-cho-keo-lai</td></tr>
+    <tr><td>Xen canh / nông lâm</td><td>6</td><td class="mono">trong-xen-canh-voi-keo-lai</td></tr>
+    <tr><td>Chọn đất / xử lý đất</td><td>5</td><td class="mono">cach-chon-dat-trong-keo-lai</td></tr>
+    <tr><td>AH7 / so sánh giống</td><td>4</td><td class="mono">keo-lai-ah7-dac-tinh-va-so-sanh</td></tr>
+    <tr><td>Giá giống / mua giống</td><td>3</td><td class="mono">bang-gia-cay-giong-keo-lai-2025</td></tr>
+    <tr><td>Tỉa cành</td><td>3</td><td class="mono">ky-thuat-tia-canh-tia-thua</td></tr>
+    <tr><td>Giá gỗ · Bón phân · FSC · Vay vốn · Thu hoạch · Phòng cháy</td><td>2 mỗi nhóm</td><td class="mono">gia-go-keo-lai-2025 · bon-phan-cho-keo-lai · rung-trong-keo-lai-va-chung-chi-fsc · vay-von-trong-rung-keo-lai · thoi-diem-thu-hoach-keo-lai · phong-chay-chua-chay-rung-keo</td></tr>
+  </table></div>
+
+  <h2>8. Trạng thái hệ thống</h2>
+  <div class="tblwrap"><table>
+    <tr><th>Hạng mục</th><th>Trạng thái</th></tr>
+    <tr><td>Firebase Hosting (redirects CDN)</td><td><span class="chip ok">Deployed 12/08</span></td></tr>
+    <tr><td>Firestore: 4 doc redirectTo + 14 bài khôi phục</td><td><span class="chip ok">Đã ghi (có backup)</span></td></tr>
+    <tr><td>Git: PR #19 merged vào main (squash)</td><td><span class="chip ok">main = code đã deploy</span></td></tr>
+    <tr><td>Scheduler: <code>generate-daily-article</code> · <code>autoReplenishTopics</code> · <code>contentExecutorWeekly</code></td><td><span class="chip ok">PAUSED</span></td></tr>
+    <tr><td>Queue topics: 8 topic trùng</td><td><span class="chip ok">blocked</span></td></tr>
+    <tr><td>3 job nghiên cứu thứ Hai (serpGapScan, gscDemandScan, strategistAgent)</td><td><span class="chip warn">ENABLED — không viết bài, chỉ đề xuất topic</span></td></tr>
+  </table></div>
+
+  <h2>9. Việc còn lại</h2>
+  <ul>
+    <li><b>Sáng 13/08 (~24h cache):</b> xác nhận bài chi-phí hiện bản mới → <b>Request Indexing</b> 5 URL: <span class="mono">/articles/chi-phi-trong-1-ha-keo-lai/</span> (ưu tiên nhất), <span class="mono">/articles/bang-gia-cay-giong-keo-lai-2025/</span>, <span class="mono">/articles/keo-lai-ah7-dac-tinh-va-so-sanh/</span>, <span class="mono">/articles/cach-chong-moi-cho-keo-lai/</span>, <span class="mono">/articles/cach-chon-dat-trong-keo-lai/</span></li>
+    <li><b>Việc 4:</b> chủ vườn duyệt từng nhóm nghi trùng (script không tự gộp)</li>
+    <li><b>Khi muốn bật lại auto-publish:</b> phải sửa <code>doc(slug).set()</code> → <code>set({...}, {merge:true})</code> và slug topic KHÔNG được trùng static slug</li>
+  </ul>
+
+  <div class="foot">
+    Báo cáo tự động tạo 12/08/2026 — toàn bộ thay đổi có thể rollback (backup tại <code>article_backups/</code>, <code>article_backups_v3/</code>; topic blocked không xóa; scheduler pause có thể resume).
+  </div>
+</div>
